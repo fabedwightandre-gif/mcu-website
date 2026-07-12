@@ -14,10 +14,6 @@ body{
 
 }
 
-
-
-/* HEADER */
-
 header{
     position: fixed;
     top: 0;
@@ -120,12 +116,6 @@ nav a:hover::after{
 
 }
 
-
-
-
-/* BANNER */
-
-
 .banner{
     position: relative;
     height: 100vh;
@@ -226,10 +216,6 @@ color: white;
 
 }
 
-
-
-/* INTRODUCTION */
-
 .introduction{
 
     background: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
@@ -268,7 +254,6 @@ color: white;
 
 }
 
-/* FEATURED HEROES */
 
 .featured-heroes{
 
@@ -348,9 +333,6 @@ color: white;
 
 
 
-/* FOOTER */
-
-
 footer{
 
 background:#111;
@@ -365,7 +347,7 @@ font-size:18px;
 
 }
 
-/* HERO PAGE */
+
 
 .hero-page{
 
@@ -553,9 +535,7 @@ font-size:18px;
 
 }
 
-/* ===============================
-   CHARACTER PROFILE
-=================================*/
+
 
 .stats{
 
@@ -646,11 +626,6 @@ font-size:18px;
 }
 
 
-
-/* ===============================
-   RELATED HEROES
-=================================*/
-
 .related-heroes{
 
     background:#141414;
@@ -729,10 +704,6 @@ font-size:18px;
     box-shadow:0 18px 30px rgba(229,9,20,.4);
 
 }
-
-/* ===============================
-   POWERS & EQUIPMENT
-=================================*/
 
 .powers,
 .equipment{
@@ -821,10 +792,6 @@ font-size:18px;
 
 }
 
-/* ===============================
-   MCU TIMELINE
-=================================*/
-
 .movies{
 
     background:#141414;
@@ -901,9 +868,6 @@ font-size:18px;
 
 }
 
-/* ===============================
-   FUN FACTS
-=================================*/
 
 .facts{
 
@@ -967,9 +931,7 @@ html{
 
 }
 
-/* =====================================
-   IRON MAN THEME
-===================================== */
+
 
 .ironman .hero-overlay h1,
 .ironman .hero-intro h2,
@@ -1008,9 +970,7 @@ html{
 
 }
 
-/* =====================================
-   CAPTAIN AMERICA THEME
-===================================== */
+
 
 .captain .hero-overlay h1,
 .captain .hero-intro h2,
@@ -1049,9 +1009,7 @@ html{
 
 }
 
-/* =====================================
-   THOR THEME
-===================================== */
+
 
 .thor .hero-overlay h1,
 .thor .hero-intro h2,
@@ -1090,9 +1048,7 @@ html{
 
 }
 
-/* =====================================
-   HULK THEME
-===================================== */
+
 
 .hulk .hero-overlay h1,
 .hulk .hero-intro h2,
@@ -1131,9 +1087,7 @@ html{
 
 }
 
-/* =====================================
-   DOCTOR STRANGE THEME
-===================================== */
+
 
 .strange .hero-overlay h1,
 .strange .hero-intro h2,
@@ -1172,9 +1126,7 @@ html{
 
 }
 
-/* =====================================
-   SPIDER-MAN THEME
-===================================== */
+
 
 .spiderman .hero-overlay h1,
 .spiderman .hero-intro h2,
@@ -1257,6 +1209,74 @@ html{
 
         transform:scale(1.05);
 
+    }
+
+}
+
+
+@media (max-width: 768px){
+
+    header{
+        padding:15px 20px;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    header h1{
+        font-size:24px;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    nav ul li{
+        margin:0;
+    }
+
+    .hero-overlay{
+        padding:40px 25px;
+    }
+
+    .hero-overlay h1{
+        font-size:48px;
+    }
+
+    .hero-overlay h3{
+        font-size:18px;
+    }
+
+    .hero-intro{
+        padding:50px 25px;
+    }
+
+    .stats{
+        padding:40px 25px;
+    }
+
+    .card-container{
+        grid-template-columns:1fr;
+    }
+
+    .hero-container{
+        grid-template-columns:1fr;
+    }
+
+    .hero-links{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .banner-text{
+        top:82%;
+    }
+
+    .btn{
+        padding:14px 32px;
+        font-size:18px;
     }
 
 }
