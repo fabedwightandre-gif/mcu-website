@@ -1197,86 +1197,287 @@ html{
 
 }
 
-@keyframes pulse{
+/* ===========================================
+        RESPONSIVE DESIGN
+=========================================== */
 
-    0%,100%{
+/* Large Tablets */
+@media (max-width:1024px){
 
-        transform:scale(1);
+header{
+    padding:20px 40px;
+}
 
-    }
+.hero-container{
+    grid-template-columns:repeat(2,1fr);
+}
 
-    50%{
+.hero-overlay{
+    padding:80px 60px;
+}
 
-        transform:scale(1.05);
-
-    }
+.hero-overlay h1{
+    font-size:58px;
+}
 
 }
 
+/* Tablets */
 
-@media (max-width: 768px){
+@media (max-width:768px){
 
-    header{
-        padding:15px 20px;
-        flex-direction:column;
-        gap:15px;
-    }
+header{
 
-    header h1{
-        font-size:24px;
-        text-align:center;
-    }
+    padding:15px 20px;
 
-    nav ul{
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:12px;
-    }
+    flex-direction:column;
 
-    nav ul li{
-        margin:0;
-    }
+    align-items:center;
 
-    .hero-overlay{
-        padding:40px 25px;
-    }
+    gap:15px;
 
-    .hero-overlay h1{
-        font-size:48px;
-    }
+}
 
-    .hero-overlay h3{
-        font-size:18px;
-    }
+header h1{
 
-    .hero-intro{
-        padding:50px 25px;
-    }
+    font-size:24px;
 
-    .stats{
-        padding:40px 25px;
-    }
+    text-align:center;
 
-    .card-container{
-        grid-template-columns:1fr;
-    }
+}
 
-    .hero-container{
-        grid-template-columns:1fr;
-    }
+nav{
 
-    .hero-links{
-        flex-direction:column;
-        align-items:center;
-    }
+    width:100%;
 
-    .banner-text{
-        top:82%;
-    }
+}
 
-    .btn{
-        padding:14px 32px;
-        font-size:18px;
-    }
+nav ul{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+nav ul li{
+
+    margin:0;
+
+}
+
+.banner{
+
+    height:70vh;
+
+}
+
+.banner-text{
+
+    top:78%;
+
+}
+
+.hero-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.hero-banner{
+
+    height:60vh;
+
+}
+
+.hero-overlay{
+
+    padding:40px;
+
+}
+
+.hero-overlay h1{
+
+    font-size:50px;
+
+}
+
+.hero-overlay h3{
+
+    font-size:20px;
+
+}
+
+.introduction,
+.hero-intro{
+
+    padding:60px 30px;
+
+}
+
+.stats{
+
+    padding:40px 25px;
+
+}
+
+.card-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.hero-links{
+
+    justify-content:center;
+
+}
+
+}
+
+/* Phones */
+
+@media (max-width:480px){
+
+header{
+
+    padding:15px;
+
+}
+
+header h1{
+
+    font-size:20px;
+
+}
+
+nav ul{
+
+    gap:10px;
+
+}
+
+nav a{
+
+    font-size:13px;
+
+}
+
+.banner{
+
+    height:65vh;
+
+}
+
+.banner-text{
+
+    top:82%;
+
+}
+
+.btn{
+
+    width:90%;
+
+    max-width:280px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    padding:16px;
+
+}
+
+.introduction h2,
+.featured-heroes h2,
+.hero-intro h2{
+
+    font-size:30px;
+
+}
+
+.introduction p,
+.hero-intro p{
+
+    font-size:17px;
+
+    line-height:1.7;
+
+}
+
+.hero-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.hero-container img{
+
+    height:420px;
+
+}
+
+.hero-banner{
+
+    height:55vh;
+
+}
+
+.hero-overlay{
+
+    padding:25px;
+
+}
+
+.hero-overlay h1{
+
+    font-size:42px;
+
+}
+
+.hero-overlay h3{
+
+    font-size:17px;
+
+}
+
+.stats{
+
+    margin-top:50px;
+
+    padding:25px;
+
+}
+
+.bar{
+
+    height:12px;
+
+}
+
+.hero-links{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.hero-links img{
+
+    width:220px;
+
+}
+
+footer{
+
+    font-size:15px;
+
+}
 
 }
