@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hulk | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="hulk">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html">Iron Man</a></li>
+<li><a href="captainamerica.html">Captain America</a></li>
+<li><a href="thor.html">Thor</a></li>
+<li><a href="hulk.html" class="active">Hulk</a></li>
+<li><a href="doctorstrange.html">Doctor Strange</a></li>
+<li><a href="spiderman.html">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="hulk.png" alt="Hulk">
+
+<div class="hero-overlay">
+
+<h1>Hulk</h1>
+
+<h3>"Hulk Smash!"</h3>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2>Who is Hulk?</h2>
+
+<p>
+
+Dr. Bruce Banner is a brilliant scientist who was exposed to intense gamma radiation during an experiment. Whenever his emotions, especially anger, reach their peak, he transforms into the Hulk—a gigantic green powerhouse possessing unmatched strength and incredible durability. Despite his immense power, Banner constantly struggles to balance intelligence with the Hulk's uncontrollable rage.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2>Character Profile</h2>
+
+<div class="stat">
+
+<p>Strength</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Durability</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Intelligence</p>
+
+<div class="bar">
+
+<div class="fill" style="width:90%;"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+<h2>Powers & Abilities</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>💪 Unlimited Strength</h3>
+
+<p>The angrier Hulk becomes, the stronger he gets, making him one of the most powerful beings in the universe.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🛡 Regeneration</h3>
+
+<p>Hulk heals from injuries at an incredible rate, allowing him to survive battles against the strongest enemies.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🏃 Superhuman Speed & Leaping</h3>
+
+<p>Instead of flying, Hulk can leap across enormous distances and move with incredible speed.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="equipment">
+
+<h2>Equipment</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🧠 Genius Intellect</h3>
+
+<p>Bruce Banner is one of the world's leading scientists, specializing in gamma radiation, physics, and engineering.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🔬 Gamma Research</h3>
+
+<p>Banner's scientific expertise has helped the Avengers solve complex technological and cosmic problems.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🧤 Nano Gauntlet</h3>
+
+<p>Professor Hulk used the Stark Nano Gauntlet to reverse the Blip and restore half of all life in Avengers: Endgame.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="movies">
+
+<h2>MCU Appearances</h2>
+
+<div class="timeline">
+
+<div class="movie">2008 • The Incredible Hulk</div>
+
+<div class="movie">2012 • The Avengers</div>
+
+<div class="movie">2013 • Iron Man 3 (Credits Scene)</div>
+
+<div class="movie">2015 • Avengers: Age of Ultron</div>
+
+<div class="movie">2017 • Thor: Ragnarok</div>
+
+<div class="movie">2018 • Avengers: Infinity War</div>
+
+<div class="movie">2019 • Avengers: Endgame</div>
+
+<div class="movie">2022 • She-Hulk: Attorney at Law</div>
+
+</div>
+
+</section>
+
+<section class="facts">
+
+<h2>Fun Facts</h2>
+
+<ul>
+
+<li>✔ Bruce Banner has seven Ph.D. degrees.</li>
+
+<li>✔ Hulk becomes stronger as his anger increases.</li>
+
+<li>✔ Hulk once held up an entire section of Avengers Headquarters after Thanos attacked.</li>
+
+<li>✔ Professor Hulk combines Banner's intelligence with Hulk's strength.</li>
+
+</ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2>Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="thor.html">
+
+<img src="page3.png">
+
+<p>Thor</p>
+
+</a>
+
+<a href="ironman.html">
+
+<img src="page1.png">
+
+<p>Iron Man</p>
+
+</a>
+
+<a href="doctorstrange.html">
+
+<img src="page5.png">
+
+<p>Doctor Strange</p>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+let current = window.pageYOffset;
+
+if(current > 100){
+
+if(current > lastScrollTop){
+
+header.style.top="-100px";
+
+}else{
+
+header.style.top="0";
+
+}
+
+}else{
+
+header.style.top="0";
+
+}
+
+lastScrollTop=current;
+
+});
+
+</script>
+
+</body>
+
+</html>

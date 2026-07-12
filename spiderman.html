@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Spider-Man | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="spiderman">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html">Iron Man</a></li>
+<li><a href="captainamerica.html">Captain America</a></li>
+<li><a href="thor.html">Thor</a></li>
+<li><a href="hulk.html">Hulk</a></li>
+<li><a href="doctorstrange.html">Doctor Strange</a></li>
+<li><a href="spiderman.html" class="active">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="spiderman.png" alt="Spider-Man">
+
+<div class="hero-overlay">
+
+<h1>Spider-Man</h1>
+
+<h3>"With great power comes great responsibility."</h3>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2>Who is Spider-Man?</h2>
+
+<p>
+
+Peter Parker is a young hero from Queens, New York, who gained extraordinary abilities after being bitten by a radioactive spider. Gifted with enhanced strength, agility, wall-crawling abilities, and his famous Spider-Sense, Peter uses his powers to protect innocent people while balancing life as a student and an Avenger.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2>Character Profile</h2>
+
+<div class="stat">
+
+<p>Strength</p>
+
+<div class="bar">
+
+<div class="fill" style="width:90%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Agility</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Spider-Sense</p>
+
+<div class="bar">
+
+<div class="fill" style="width:98%;"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+<h2>Powers & Abilities</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🕷 Spider-Sense</h3>
+
+<p>A heightened danger detection ability that alerts Peter to incoming threats before they happen.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🧗 Wall Crawling</h3>
+
+<p>Spider-Man can cling to and climb nearly any surface with incredible ease.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🤸 Super Agility</h3>
+
+<p>His enhanced reflexes and acrobatic skills make him one of the fastest and most agile heroes in the MCU.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="equipment">
+
+<h2>Suits & Equipment</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🕸 Web Shooters</h3>
+
+<p>Custom-built devices created by Peter Parker that fire strong synthetic webbing for swinging, capturing enemies, and creating shields.</p>
+
+</div>
+
+<div class="card">
+
+<h3>❤️ Iron Spider Suit</h3>
+
+<p>A nanotechnology suit created by Tony Stark featuring enhanced armor and four mechanical spider legs.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🕶 Stark Suit</h3>
+
+<p>An advanced suit equipped with AI support, reconnaissance drones, enhanced vision modes, and web-shooter upgrades.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="movies">
+
+<h2>MCU Appearances</h2>
+
+<div class="timeline">
+
+<div class="movie">2016 • Captain America: Civil War</div>
+
+<div class="movie">2017 • Spider-Man: Homecoming</div>
+
+<div class="movie">2018 • Avengers: Infinity War</div>
+
+<div class="movie">2019 • Avengers: Endgame</div>
+
+<div class="movie">2019 • Spider-Man: Far From Home</div>
+
+<div class="movie">2021 • Spider-Man: No Way Home</div>
+
+</div>
+
+</section>
+
+<section class="facts">
+
+<h2>Fun Facts</h2>
+
+<ul>
+
+<li>✔ Peter Parker was recruited into the Avengers by Tony Stark.</li>
+
+<li>✔ Spider-Man created his own web shooters using his scientific knowledge.</li>
+
+<li>✔ He was one of the youngest Avengers in the MCU.</li>
+
+<li>✔ Spider-Man helped save the universe during the Battle of Earth in Avengers: Endgame.</li>
+
+</ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2>Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="ironman.html">
+
+<img src="page1.png">
+
+<p>Iron Man</p>
+
+</a>
+
+<a href="doctorstrange.html">
+
+<img src="page5.png">
+
+<p>Doctor Strange</p>
+
+</a>
+
+<a href="captainamerica.html">
+
+<img src="page2.png">
+
+<p>Captain America</p>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+let current = window.pageYOffset;
+
+if(current > 100){
+
+if(current > lastScrollTop){
+header.style.top="-100px";
+}else{
+header.style.top="0";
+}
+
+}else{
+
+header.style.top="0";
+
+}
+
+lastScrollTop=current;
+
+});
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Captain America | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="captain">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html">Iron Man</a></li>
+<li><a href="captainamerica.html" class="active">Captain America</a></li>
+<li><a href="thor.html">Thor</a></li>
+<li><a href="hulk.html">Hulk</a></li>
+<li><a href="doctorstrange.html">Doctor Strange</a></li>
+<li><a href="spiderman.html">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="captain.png" alt="Captain America">
+
+<div class="hero-overlay">
+
+<h1 style="color:#1565C0;">Captain America</h1>
+
+<h3>"I can do this all day."</h3>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2 style="color:#1565C0;">Who is Captain America?</h2>
+
+<p>
+
+Steve Rogers was once a frail young man determined to serve his country during World War II. After receiving the Super Soldier Serum, he became Captain America, a symbol of courage, justice, and leadership. Armed with his iconic Vibranium shield, he inspires heroes around the world through unwavering determination and selflessness.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2 style="color:#1565C0;">Character Profile</h2>
+
+<div class="stat">
+
+<p>Strength</p>
+
+<div class="bar">
+
+<div class="fill" style="width:95%; background:#1565C0;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Leadership</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%; background:#1565C0;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Combat Skills</p>
+
+<div class="bar">
+
+<div class="fill" style="width:98%; background:#1565C0;"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+<h2 style="color:#1565C0;">Powers & Abilities</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🛡 Vibranium Shield</h3>
+
+<p>Captain America's shield absorbs impacts and can be thrown with incredible precision before returning to him.</p>
+
+</div>
+
+<div class="card">
+
+<h3>💪 Super Soldier</h3>
+
+<p>The Super Soldier Serum enhanced Steve Rogers' strength, speed, endurance, and agility beyond normal human limits.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🥊 Master Combatant</h3>
+
+<p>Steve is one of Earth's greatest hand-to-hand fighters and tactical leaders.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="equipment">
+
+<h2 style="color:#1565C0;">Equipment</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🛡 Vibranium Shield</h3>
+
+<p>A nearly indestructible shield made of Vibranium, capable of absorbing enormous amounts of kinetic energy.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🏍 Harley-Davidson Motorcycle</h3>
+
+<p>Captain America often uses specially modified military motorcycles during combat missions.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🎖 Tactical Uniform</h3>
+
+<p>Designed for maximum mobility and protection while representing the ideals of freedom and justice.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="movies">
+
+<h2 style="color:#1565C0;">MCU Appearances</h2>
+
+<div class="timeline">
+
+<div class="movie">2011 • Captain America: The First Avenger</div>
+
+<div class="movie">2012 • The Avengers</div>
+
+<div class="movie">2014 • Captain America: The Winter Soldier</div>
+
+<div class="movie">2015 • Avengers: Age of Ultron</div>
+
+<div class="movie">2016 • Captain America: Civil War</div>
+
+<div class="movie">2018 • Avengers: Infinity War</div>
+
+<div class="movie">2019 • Avengers: Endgame</div>
+
+</div>
+
+</section>
+
+<section class="facts">
+
+<h2 style="color:#1565C0;">Fun Facts</h2>
+
+<ul>
+
+<li>✔ Steve Rogers was originally rejected from military service because of health problems.</li>
+
+<li>✔ Captain America's shield is made of Vibranium, one of the strongest materials in the MCU.</li>
+
+<li>✔ He was frozen in ice for nearly 70 years before being discovered by S.H.I.E.L.D.</li>
+
+<li>✔ Steve Rogers proved worthy to wield Mjolnir during Avengers: Endgame.</li>
+
+</ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2 style="color:#1565C0;">Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="doctorstrange.html">
+
+<img src="page5.png">
+
+<p>Doctor Strange</p>
+
+</a>
+
+<a href="hulk.html">
+
+<img src="page4.png">
+
+<p>Hulk</p>
+
+</a>
+
+<a href="ironman.html">
+
+<img src="page1.png">
+
+<p>Iron Man</p>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+let current = window.pageYOffset;
+
+if(current > 100){
+
+if(current > lastScrollTop){
+
+header.style.top="-100px";
+
+}else{
+
+header.style.top="0";
+
+}
+
+}else{
+
+header.style.top="0";
+
+}
+
+lastScrollTop=current;
+
+});
+
+</script>
+
+</body>
+
+</html>

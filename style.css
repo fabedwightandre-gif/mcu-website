@@ -1,0 +1,1262 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#0d0d0d;
+    color:white;
+
+}
+
+
+
+/* HEADER */
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: transparent;
+
+    z-index: 1000;
+
+    transition: top .4s ease;
+}
+
+header h1{
+    color:white;
+    font-size: 32px;
+
+    white-space: nowrap;
+
+    opacity:0;
+    transform:scale(1);
+
+    animation: marvelLogo 1.8s ease forwards;
+}
+
+header h1 span{
+    color:#e50914;
+    font-size: 32px;
+
+    opacity:0;
+    transform:scale(1);
+
+    animation: marvelLogo 1.8s ease forwards;
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+}
+
+
+
+nav ul li{
+
+margin-left: 20px;
+
+}
+
+
+
+nav a{
+    position:relative;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+nav a.active{
+
+    color:#e50914;
+
+}
+
+nav a.active::after{
+
+    width:100%;
+
+}
+
+nav a::after{
+
+    content:"";
+    position:absolute;
+
+    left:0;
+    bottom:-6px;
+
+    width:0%;
+    height:2px;
+
+    background:#e50914;
+
+    transition:.3s;
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+
+/* BANNER */
+
+
+.banner{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+
+.banner video{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+
+
+
+.banner-text{
+
+    position:absolute;
+
+    top:80%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    z-index:10;
+
+}
+
+.button-wrapper{
+
+    animation:fadeUp 1.4s ease forwards;
+
+}
+
+
+
+.banner-text h2{
+
+font-size:clamp(50px, 8vw, 72px);
+
+margin-bottom:0px;
+
+}
+
+
+
+.banner-text p{
+
+font-size:22px;
+color: white;
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:18px 45px;
+
+    background:#e50914;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+    opacity:0;
+
+    animation:
+        fadeUp 1.4s ease forwards 10s,
+        pulse 2.5s ease-in-out infinite 11.4s;
+
+}
+
+.btn:hover{
+
+    background:#ff2b2b;
+
+    border-color:#ff2b2b;
+
+    transform:translateY(-6px);
+
+    box-shadow:0 12px 35px rgba(229,9,20,.65);
+
+}
+
+
+
+/* INTRODUCTION */
+
+.introduction{
+
+    background: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 90px 60px;
+
+}
+
+.introduction h2{
+
+    color: #e50914;
+
+    font-size: 45px;
+
+    margin-bottom: 25px;
+
+    letter-spacing: 2px;
+
+}
+
+.introduction p{
+
+    max-width: 900px;
+
+    margin: 20px auto;
+
+    font-size: 20px;
+
+    line-height: 1.9;
+
+    color: #dddddd;
+
+}
+
+/* FEATURED HEROES */
+
+.featured-heroes{
+
+    background:#141414;
+
+    padding:80px 50px;
+
+    text-align:center;
+
+}
+
+.featured-heroes h2{
+
+    color:#e50914;
+
+    font-size:40px;
+
+    margin-bottom:50px;
+
+}
+
+.hero-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:40px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+.hero-container a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.hero-container img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.5);
+
+}
+
+.hero-container p{
+
+    margin-top:15px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.hero-container a:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+background:#111;
+
+color:white;
+
+padding:30px;
+
+text-align:center;
+
+font-size:18px;
+
+}
+
+/* HERO PAGE */
+
+.hero-page{
+
+    padding:140px 40px 80px;
+
+    text-align:center;
+
+    background:#111;
+
+    color:white;
+
+}
+
+.hero-page img{
+
+    width:500px;
+    max-width:90%;
+    height:auto;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.6);
+
+    margin-bottom:30px;
+
+}
+
+.hero-page h1{
+
+    font-size:55px;
+
+    color:#e50914;
+
+}
+
+.hero-page h3{
+
+    margin:15px 0 30px;
+
+    color:#cccccc;
+
+    font-weight:normal;
+
+}
+
+.hero-page p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+.hero-banner{
+
+    position:relative;
+
+    width:100%;
+
+    height:80vh;
+
+    overflow:hidden;
+
+}
+
+.hero-banner img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:transform 8s ease, filter .5s ease;
+
+}
+
+.hero-banner:hover img{
+
+    transform:scale(1.08);
+
+    filter:brightness(.8);
+
+}
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.55)
+    );
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-end;
+
+    padding:100px;
+
+    align-items:flex-start;
+
+}
+
+.hero-overlay h1{
+
+    color:#e50914;
+
+    font-size:72px;
+
+    letter-spacing:4px;
+
+    margin-top: 30px;
+
+}
+
+.hero-overlay p{
+
+    color:white;
+
+    font-size:26px;
+
+    margin-top:20px;
+
+}
+
+.hero-intro{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:80px 100px;
+
+    margin-top:40px;
+
+}
+
+.hero-intro h2{
+
+    color:#e50914;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+.hero-intro p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#d9d9d9;
+
+}
+
+.stats{
+
+    background:#141414;
+
+    padding:80px;
+
+    max-width:900px;
+
+    margin:auto;
+
+    margin-top: 100px;
+
+}
+
+/* ===============================
+   CHARACTER PROFILE
+=================================*/
+
+.stats{
+
+    background:#141414;
+
+    max-width:1000px;
+
+    margin:100px auto;
+
+    padding:70px;
+
+    border-radius:20px;
+
+}
+
+.stats h2{
+
+    color:#e50914;
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:42px;
+
+}
+
+.stat{
+
+    margin:35px 0;
+
+}
+
+.stat p{
+
+    margin-bottom:12px;
+
+    font-size:20px;
+
+}
+
+.bar{
+
+    height:14px;
+
+    background:#333;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.fill{
+
+    height:100%;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        90deg,
+        #b30000,
+        #ff1e1e
+    );
+
+}
+
+.bar{
+
+    background:#333;
+
+    height:10px;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+}
+
+.fill{
+
+    height:100%;
+
+    background:#e50914;
+
+    border-radius:20px;
+
+}
+
+
+
+/* ===============================
+   RELATED HEROES
+=================================*/
+
+.related-heroes{
+
+    background:#141414;
+
+    padding:90px 80px;
+
+    text-align:center;
+
+}
+
+.related-heroes h2{
+
+    color:#e50914;
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+}
+
+.hero-links{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+.hero-links a{
+
+    background:#1c1c1c;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.hero-links img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.5);
+
+}
+
+
+.hero-links a:hover{
+
+    background:#e50914;
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 30px rgba(229,9,20,.4);
+
+}
+
+/* ===============================
+   POWERS & EQUIPMENT
+=================================*/
+
+.powers,
+.equipment{
+
+    background:#111;
+    padding:90px 80px;
+    text-align:center;
+
+}
+
+.powers h2,
+.equipment h2{
+
+    color:#e50914;
+    font-size:42px;
+    margin-bottom:60px;
+    letter-spacing:2px;
+
+}
+
+.card-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+.card{
+
+    background:linear-gradient(145deg,#181818,#101010);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:35px;
+
+    transition:.35s;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    top:0;
+
+    width:100%;
+    height:5px;
+
+    background:#e50914;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.5);
+
+}
+
+.card h3{
+
+    color:#e50914;
+    font-size:24px;
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    color:#d5d5d5;
+    line-height:1.8;
+    font-size:18px;
+
+}
+
+/* ===============================
+   MCU TIMELINE
+=================================*/
+
+.movies{
+
+    background:#141414;
+
+    padding:90px 80px;
+
+}
+
+.movies h2{
+
+    color:#e50914;
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:70px;
+
+}
+
+.timeline{
+
+    max-width:900px;
+
+    margin:auto;
+
+    border-left:4px solid #e50914;
+
+    padding-left:35px;
+
+}
+
+.movie{
+
+    position:relative;
+
+    margin-bottom:40px;
+
+    background:#1c1c1c;
+
+    padding:22px 28px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.movie::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-47px;
+
+    top:24px;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#e50914;
+
+}
+
+.movie:hover{
+
+    transform:translateX(10px);
+
+    background:#252525;
+
+}
+
+/* ===============================
+   FUN FACTS
+=================================*/
+
+.facts{
+
+    background:#111;
+
+    padding:90px;
+
+    text-align:center;
+
+}
+
+.facts h2{
+
+    color:#e50914;
+
+    margin-bottom:50px;
+
+    font-size:42px;
+
+}
+
+.facts ul{
+
+    list-style:none;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.facts li{
+
+    background:#1b1b1b;
+
+    margin:20px 0;
+
+    padding:20px 30px;
+
+    border-left:5px solid #e50914;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    text-align:left;
+
+}
+
+.facts li:hover{
+
+    transform:translateX(10px);
+
+    background:#262626;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* =====================================
+   IRON MAN THEME
+===================================== */
+
+.ironman .hero-overlay h1,
+.ironman .hero-intro h2,
+.ironman .stats h2,
+.ironman .powers h2,
+.ironman .equipment h2,
+.ironman .movies h2,
+.ironman .facts h2,
+.ironman .related-heroes h2{
+
+    color:#e50914;
+
+}
+
+.ironman .fill{
+
+    background:#e50914;
+
+}
+
+.ironman .card::before{
+
+    background:#e50914;
+
+}
+
+.ironman .movie::before{
+
+    background:#e50914;
+
+}
+
+.ironman .facts li{
+
+    border-left:5px solid #e50914;
+
+}
+
+/* =====================================
+   CAPTAIN AMERICA THEME
+===================================== */
+
+.captain .hero-overlay h1,
+.captain .hero-intro h2,
+.captain .stats h2,
+.captain .powers h2,
+.captain .equipment h2,
+.captain .movies h2,
+.captain .facts h2,
+.captain .related-heroes h2{
+
+    color:#1565C0;
+
+}
+
+.captain .fill{
+
+    background:#1565C0;
+
+}
+
+.captain .card::before{
+
+    background:#1565C0;
+
+}
+
+.captain .movie::before{
+
+    background:#1565C0;
+
+}
+
+.captain .facts li{
+
+    border-left:5px solid #1565C0;
+
+}
+
+/* =====================================
+   THOR THEME
+===================================== */
+
+.thor .hero-overlay h1,
+.thor .hero-intro h2,
+.thor .stats h2,
+.thor .powers h2,
+.thor .equipment h2,
+.thor .movies h2,
+.thor .facts h2,
+.thor .related-heroes h2{
+
+    color:#FFC107;
+
+}
+
+.thor .fill{
+
+    background:#FFC107;
+
+}
+
+.thor .card::before{
+
+    background:#FFC107;
+
+}
+
+.thor .movie::before{
+
+    background:#FFC107;
+
+}
+
+.thor .facts li{
+
+    border-left:5px solid #FFC107;
+
+}
+
+/* =====================================
+   HULK THEME
+===================================== */
+
+.hulk .hero-overlay h1,
+.hulk .hero-intro h2,
+.hulk .stats h2,
+.hulk .powers h2,
+.hulk .equipment h2,
+.hulk .movies h2,
+.hulk .facts h2,
+.hulk .related-heroes h2{
+
+    color:#2E7D32;
+
+}
+
+.hulk .fill{
+
+    background:#2E7D32;
+
+}
+
+.hulk .card::before{
+
+    background:#2E7D32;
+
+}
+
+.hulk .movie::before{
+
+    background:#2E7D32;
+
+}
+
+.hulk .facts li{
+
+    border-left:5px solid #2E7D32;
+
+}
+
+/* =====================================
+   DOCTOR STRANGE THEME
+===================================== */
+
+.strange .hero-overlay h1,
+.strange .hero-intro h2,
+.strange .stats h2,
+.strange .powers h2,
+.strange .equipment h2,
+.strange .movies h2,
+.strange .facts h2,
+.strange .related-heroes h2{
+
+    color:#FF8C00;
+
+}
+
+.strange .fill{
+
+    background:#FF8C00;
+
+}
+
+.strange .card::before{
+
+    background:#FF8C00;
+
+}
+
+.strange .movie::before{
+
+    background:#FF8C00;
+
+}
+
+.strange .facts li{
+
+    border-left:5px solid #FF8C00;
+
+}
+
+/* =====================================
+   SPIDER-MAN THEME
+===================================== */
+
+.spiderman .hero-overlay h1,
+.spiderman .hero-intro h2,
+.spiderman .stats h2,
+.spiderman .powers h2,
+.spiderman .equipment h2,
+.spiderman .movies h2,
+.spiderman .facts h2,
+.spiderman .related-heroes h2{
+
+    color:#C62828;
+
+}
+
+.spiderman .fill{
+
+    background:#C62828;
+
+}
+
+.spiderman .card::before{
+
+    background:#C62828;
+
+}
+
+.spiderman .movie::before{
+
+    background:#C62828;
+
+}
+
+.spiderman .facts li{
+
+    border-left:5px solid #C62828;
+
+}
+
+@keyframes marvelLogo{
+
+    0%{
+        opacity:0;
+        transform:scale(0.8);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+}

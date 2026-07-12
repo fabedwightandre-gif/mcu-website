@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Iron Man | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="ironman">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html" class="active">Iron Man</a></li>
+<li><a href="captainamerica.html">Captain America</a></li>
+<li><a href="thor.html">Thor</a></li>
+<li><a href="hulk.html">Hulk</a></li>
+<li><a href="doctorstrange.html">Doctor Strange</a></li>
+<li><a href="spiderman.html">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="ironman.png" alt="Iron Man">
+
+     <div class="hero-overlay">
+
+        <h1>Iron Man</h1>
+
+<h3>"Genius. Billionaire. Playboy. Philanthropist."</h3><br>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2>Who is Iron Man?</h2>
+
+<p>
+
+Tony Stark inherited Stark Industries from his father and became one of the world's leading inventors. After surviving a life-changing attack, he transformed himself into the superhero Iron Man and used his intelligence to defend humanity from global threats.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<br><h2>Character Profile</h2>
+
+<div class="stat">
+
+<p>Intelligence</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Strength</p>
+
+<div class="bar">
+
+<div class="fill" style="width:80%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Technology</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+    <h2>Powers & Abilities</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>🦾 Powered Armor</h3>
+            <p>Iron Man's suit enhances his strength, durability, and combat abilities.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Flight</h3>
+            <p>Advanced thrusters allow Tony Stark to fly at incredible speeds.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Repulsor Blasts</h3>
+            <p>Powerful energy beams fired from the palms of his armor.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="equipment">
+
+    <h2>Armor & Equipment</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Arc Reactor</h3>
+            <p>The clean energy source that powers Iron Man's suit.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mark 85 Armor</h3>
+            <p>The most advanced nanotechnology suit used during Avengers: Endgame.</p>
+        </div>
+
+        <div class="card">
+            <h3>J.A.R.V.I.S. & F.R.I.D.A.Y.</h3>
+            <p>Artificial intelligence assistants that help Tony in battle.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="movies">
+
+    <h2>MCU Appearances</h2>
+
+    <div class="timeline">
+
+        <div class="movie">2008 • Iron Man</div>
+
+        <div class="movie">2010 • Iron Man 2</div>
+
+        <div class="movie">2012 • The Avengers</div>
+
+        <div class="movie">2013 • Iron Man 3</div>
+
+        <div class="movie">2015 • Avengers: Age of Ultron</div>
+
+        <div class="movie">2016 • Captain America: Civil War</div>
+
+        <div class="movie">2018 • Avengers: Infinity War</div>
+
+        <div class="movie">2019 • Avengers: Endgame</div>
+
+    </div>
+
+</section>
+
+<section class="facts">
+
+    <h2>Fun Facts</h2>
+
+    <ul>
+
+        <li>✔ Tony Stark built his first Iron Man suit while being held captive.</li>
+
+        <li>✔ Iron Man was the first MCU movie released in 2008.</li>
+
+        <li>✔ Tony Stark founded the Avengers.</li>
+
+        <li>✔ His sacrifice in Endgame saved the universe.</li>
+
+    </ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2>Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="captainamerica.html">
+<img src="page2.png">
+<p>Captain America</p></a>
+
+<a href="thor.html">
+<img src="page3.png">
+<p>Thor</p></a>
+
+<a href="spiderman.html">
+<img src="page6.png">
+<p>Spider-Man</p></a>
+
+</div>
+
+</section>
+<script>
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+    let current = window.pageYOffset;
+
+    if (current > 100) {
+
+        if (current > lastScrollTop) {
+            header.style.top = "-100px";
+        } else {
+            header.style.top = "0";
+        }
+
+    } else {
+
+        header.style.top = "0";
+
+    }
+
+    lastScrollTop = current;
+
+});
+</script>
+<footer>
+    <p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>

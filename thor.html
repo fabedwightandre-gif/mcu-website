@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thor | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="thor">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html">Iron Man</a></li>
+<li><a href="captainamerica.html">Captain America</a></li>
+<li><a href="thor.html" class="active">Thor</a></li>
+<li><a href="hulk.html">Hulk</a></li>
+<li><a href="doctorstrange.html">Doctor Strange</a></li>
+<li><a href="spiderman.html">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="thor.png" alt="Thor">
+
+<div class="hero-overlay">
+
+<h1>Thor</h1>
+
+<h3>"Bring me Thanos!"</h3>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2>Who is Thor?</h2>
+
+<p>
+
+Thor Odinson is the God of Thunder and the crown prince of Asgard. Wielding the legendary weapons Mjolnir and Stormbreaker, Thor possesses immense strength, lightning manipulation, and centuries of battle experience. Despite his godly power, he values loyalty, honor, and protecting the Nine Realms.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2>Character Profile</h2>
+
+<div class="stat">
+
+<p>Strength</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Lightning Power</p>
+
+<div class="bar">
+
+<div class="fill" style="width:100%;"></div>
+
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Durability</p>
+
+<div class="bar">
+
+<div class="fill" style="width:98%;"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+<h2>Powers & Abilities</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>⚡ God of Thunder</h3>
+
+<p>Thor can summon and control lightning capable of devastating entire battlefields.</p>
+
+</div>
+
+<div class="card">
+
+<h3>💪 Superhuman Strength</h3>
+
+<p>One of the strongest Avengers, Thor possesses immense physical power and endurance.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌩 Flight</h3>
+
+<p>Using Mjolnir or Stormbreaker, Thor can soar through the skies at incredible speed.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="equipment">
+
+<h2>Weapons & Equipment</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>🔨 Mjolnir</h3>
+
+<p>The enchanted hammer forged in Nidavellir, granting Thor mastery over thunder and lightning.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🪓 Stormbreaker</h3>
+
+<p>An immensely powerful axe capable of summoning the Bifrost and defeating cosmic threats.</p>
+
+</div>
+
+<div class="card">
+
+<h3>👑 Asgardian Armor</h3>
+
+<p>Armor crafted for the Prince of Asgard, providing exceptional protection in battle.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="movies">
+
+<h2>MCU Appearances</h2>
+
+<div class="timeline">
+
+<div class="movie">2011 • Thor</div>
+
+<div class="movie">2012 • The Avengers</div>
+
+<div class="movie">2013 • Thor: The Dark World</div>
+
+<div class="movie">2015 • Avengers: Age of Ultron</div>
+
+<div class="movie">2017 • Thor: Ragnarok</div>
+
+<div class="movie">2018 • Avengers: Infinity War</div>
+
+<div class="movie">2019 • Avengers: Endgame</div>
+
+<div class="movie">2022 • Thor: Love and Thunder</div>
+
+</div>
+
+</section>
+
+<section class="facts">
+
+<h2>Fun Facts</h2>
+
+<ul>
+
+<li>✔ Thor is over 1,500 years old.</li>
+
+<li>✔ Only those deemed worthy can lift Mjolnir.</li>
+
+<li>✔ Stormbreaker can summon the Bifrost without Heimdall.</li>
+
+<li>✔ Thor is one of the founding members of the Avengers.</li>
+
+</ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2>Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="captainamericahtml">
+
+<img src="page2.png">
+
+<p>Captain America</p>
+
+</a>
+
+<a href="ironman.html">
+
+<img src="page1.png">
+
+<p>Iron Man</p>
+
+</a>
+
+<a href="hulk.html">
+
+<img src="page4.png">
+
+<p>Hulk</p>
+
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+let current = window.pageYOffset;
+
+if(current > 100){
+
+if(current > lastScrollTop){
+
+header.style.top="-100px";
+
+}else{
+
+header.style.top="0";
+
+}
+
+}else{
+
+header.style.top="0";
+
+}
+
+lastScrollTop=current;
+
+});
+
+</script>
+
+</body>
+
+</html>

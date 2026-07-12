@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Doctor Strange | Marvel Cinematic Universe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="strange">
+
+<header>
+
+<h1><span>Marvel</span> Cinematic Universe</h1>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="ironman.html">Iron Man</a></li>
+<li><a href="captainamerica.html">Captain America</a></li>
+<li><a href="thor.html">Thor</a></li>
+<li><a href="hulk.html">Hulk</a></li>
+<li><a href="doctorstrange.html" class="active">Doctor Strange</a></li>
+<li><a href="spiderman.html">Spider-Man</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero-banner">
+
+<img src="strange.png" alt="Doctor Strange">
+
+<div class="hero-overlay">
+
+<h1>Doctor Strange</h1>
+
+<h3>"We're in the Endgame now."</h3>
+
+</div>
+
+</section>
+
+<section class="hero-intro">
+
+<h2>Who is Doctor Strange?</h2>
+
+<p>
+
+Dr. Stephen Strange was once a brilliant but arrogant neurosurgeon whose life changed after a devastating car accident. Seeking healing, he discovered the mystic arts and trained under the Ancient One. As the Sorcerer Supreme's successor, Doctor Strange now protects Earth from magical and multiversal threats using his extraordinary mastery of the mystic arts.
+
+</p>
+
+</section>
+
+<section class="stats">
+
+<h2>Character Profile</h2>
+
+<div class="stat">
+
+<p>Magic Power</p>
+
+<div class="bar">
+<div class="fill" style="width:100%;"></div>
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Intelligence</p>
+
+<div class="bar">
+<div class="fill" style="width:98%;"></div>
+</div>
+
+</div>
+
+<div class="stat">
+
+<p>Combat Skills</p>
+
+<div class="bar">
+<div class="fill" style="width:85%;"></div>
+</div>
+
+</div>
+
+</section>
+
+<section class="powers">
+
+<h2>Powers & Abilities</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>✨ Mystic Arts</h3>
+<p>Doctor Strange casts powerful spells capable of shielding allies, attacking enemies, and manipulating magical energy.</p>
+</div>
+
+<div class="card">
+<h3>🌀 Portal Creation</h3>
+<p>Using Sling Rings, Strange opens portals across Earth and even between dimensions in an instant.</p>
+</div>
+
+<div class="card">
+<h3>🌌 Astral Projection</h3>
+<p>He can separate his spirit from his physical body, allowing him to travel and battle on the astral plane.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="equipment">
+
+<h2>Artifacts & Equipment</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>🧥 Cloak of Levitation</h3>
+<p>A magical relic that grants Doctor Strange flight while acting as an intelligent companion during battle.</p>
+</div>
+
+<div class="card">
+<h3>🟢 Eye of Agamotto</h3>
+<p>Once containing the Time Stone, this legendary artifact became one of Strange's most iconic mystical relics.</p>
+</div>
+
+<div class="card">
+<h3>⭕ Sling Ring</h3>
+<p>A mystical ring that enables sorcerers to create portals across space and dimensions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="movies">
+
+<h2>MCU Appearances</h2>
+
+<div class="timeline">
+
+<div class="movie">2016 • Doctor Strange</div>
+
+<div class="movie">2017 • Thor: Ragnarok</div>
+
+<div class="movie">2018 • Avengers: Infinity War</div>
+
+<div class="movie">2019 • Avengers: Endgame</div>
+
+<div class="movie">2021 • Spider-Man: No Way Home</div>
+
+<div class="movie">2022 • Doctor Strange in the Multiverse of Madness</div>
+
+</div>
+
+</section>
+
+<section class="facts">
+
+<h2>Fun Facts</h2>
+
+<ul>
+
+<li>✔ Stephen Strange was one of the world's best neurosurgeons before becoming a sorcerer.</li>
+
+<li>✔ He viewed over 14 million possible futures before the battle against Thanos.</li>
+
+<li>✔ The Cloak of Levitation has a personality of its own.</li>
+
+<li>✔ Doctor Strange protects Earth from magical and multiversal threats.</li>
+
+</ul>
+
+</section>
+
+<section class="related-heroes">
+
+<h2>Related Heroes</h2>
+
+<div class="hero-links">
+
+<a href="spiderman.html">
+<img src="page6.png">
+<p>Spider-Man</p>
+</a>
+
+<a href="ironman.html">
+<img src="page1.png">
+<p>Iron Man</p>
+</a>
+
+<a href="thor.html">
+<img src="page3.png">
+<p>Thor</p>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>&copy; <span id="year"></span> Marvel Cinematic Universe Fan Website</p>
+
+</footer>
+
+<script>
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+let lastScrollTop = 0;
+const header = document.querySelector("header");
+
+window.addEventListener("scroll", () => {
+
+let current = window.pageYOffset;
+
+if(current > 100){
+
+if(current > lastScrollTop){
+header.style.top="-100px";
+}else{
+header.style.top="0";
+}
+
+}else{
+
+header.style.top="0";
+
+}
+
+lastScrollTop=current;
+
+});
+
+</script>
+
+</body>
+</html>
